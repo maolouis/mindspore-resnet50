@@ -1,3 +1,4 @@
 datasets/
 resnet_dataset/
 __pycache__/
+*.ckpt
